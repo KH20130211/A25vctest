@@ -296,8 +296,8 @@ body {
 <option value="https://kh20130211.github.io/A25vctest/html/074.html">[074]ステルク</option>
 <option value="https://kh20130211.github.io/A25vctest/html/056.html">[056]エスティ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/057.html">[057]トトリ</option>
-<option value="https://kh20130211.github.io/A25vctest/html/094.html">[094]トトリ(🆕船乗り)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/073.html">[073]トトリ(冬服)</option>
+<option value="https://kh20130211.github.io/A25vctest/html/094.html">[094]トトリ(🆕船乗り)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/158.html">[158]トトリ(🆕19歳)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/159.html">[159]ミミ(20歳)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/021.html">[021]メルル</option>
@@ -397,15 +397,15 @@ const targetFrame = document.getElementById('targetframe');
 
 const IMAGE_BASE = 'https://file.garden/akcOZYW-JC2LjOFd/A25_data/html/';
 
-// optionのvalue (xxx.html / xxx_y.html) から先頭3桁の数列を抽出
-function extractThreeDigits(url) {
-  const match = url.match(/\/(\d{3})(?:_[^/]+)?\.html(?:\?.*)?$/);
+// optionのvalue末尾のファイル名（xxx.html や xxx_y.html）を抽出
+function extractFileName(url) {
+  const match = url.match(/\/([^/]+)\.html(?:\?.*)?$/);
   return match ? match[1] : null;
 }
 
 function buildImageUrl(url) {
-  const code = extractThreeDigits(url);
-  return code ? `${IMAGE_BASE}${code}.webp` : null;
+  const name = extractFileName(url);
+  return name ? `${IMAGE_BASE}${name}.webp` : null;
 }
 
 // 元のselect要素の変更時処理を維持
