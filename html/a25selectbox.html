@@ -2,7 +2,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<style> html,body { height: 100%; margin: 0; overflow: hidden; } .fullheight { height: 600px; width: 400px; } .selectbox { text-align:left; margin-top: 10px;} </style>
+<style>
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+body {
+  display: flex;
+  flex-direction: column;
+}
+.fullheight {
+  height: 600px;
+  width: 400px;
+  order: 1; /* 上側に表示 */
+}
+.selectbox {
+  text-align: left;
+  margin-top: 10px;
+  padding: 5px 30px;
+  order: 2; /* 下側に表示 */
+}
+
+/* セレクトボックス本体のデザイン */
+#selectdata {
+  padding: 5px 32px 5px 15px; /* 右側は矢印分の余白を確保 */
+  margin-bottom: 10px;
+  border: 5px double #bbb9a2;
+  border-radius: 30px;
+  background-color: #5a6883;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer;
+
+  /* ブラウザ標準の見た目をリセットしてカスタム矢印を表示 */
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 14px;
+}
+
+/* プルダウン内の選択肢の背景色・文字色 */
+#selectdata option,
+#selectdata optgroup {
+  background-color: #5a6883;
+  color: #ffffff;
+}
+</style>
 <title>レスナ、星の悲鳴が聞こえないかしら</title>
 </head>
 <script src="https://file.garden/akcOZYW-JC2LjOFd/A25_data/inframe_selector.js"></script>
@@ -14,8 +62,8 @@
 <option value="https://kh20130211.github.io/A25vctest/html/084.html">[084]レスナ(学園)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/085.html">[085]エレン</option>
 <option value="https://kh20130211.github.io/A25vctest/html/086.html">[086]ロロナ(学園)</option>
-<option value="https://kh20130211.github.io/A25vctest/html/088.html">[088]ソフィー(学園)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/087.html">[087]ミミ(学園)</option>
+<option value="https://kh20130211.github.io/A25vctest/html/088.html">[088]ソフィー(学園)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/089.html">[089]ライザ(学園)</option>
 </optgroup>
 <optgroup label="⭐レスレリ学園2学期">
@@ -67,8 +115,8 @@
 <option value="https://kh20130211.github.io/A25vctest/html/052_1.html">[052]フロッケ(決戦)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/180.html">[180]フロッケ (広瀬)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/053.html">[053]ランツェ</option>
-<option value="https://kh20130211.github.io/A25vctest/html/127.html">[127]ブラッド</option>
 <option value="https://kh20130211.github.io/A25vctest/html/126.html">[126]マクダ</option>
+<option value="https://kh20130211.github.io/A25vctest/html/127.html">[127]ブラッド</option>
 <option value="https://kh20130211.github.io/A25vctest/html/124.html">[124]ミーケ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/125.html">[125]ディオーナ</option>
 </optgroup>
@@ -77,18 +125,18 @@
 <option value="https://kh20130211.github.io/A25vctest/html/149.html">[149]ヨハナⅡ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/187.html">[187]ヨハナⅡ(水着)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/108.html">[108]ララ</option>
-<option value="https://kh20130211.github.io/A25vctest/html/148.html">[148]ララ(水着)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/135.html">[135]ララ(礼装)</option>
+<option value="https://kh20130211.github.io/A25vctest/html/148.html">[148]ララ(水着)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/107.html">[107]ジェロン</option>
 <option value="https://kh20130211.github.io/A25vctest/html/217.html">[217]ジェロン(冒険者)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/128.html">[128]アンチュ</option>
-<option value="https://kh20130211.github.io/A25vctest/html/205.html">[205]アンチュ(バニー)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/185.html">[185]アンチュ(水着)</option>
+<option value="https://kh20130211.github.io/A25vctest/html/205.html">[205]アンチュ(バニー)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/129.html">[129]ワルター</option>
 <option value="https://kh20130211.github.io/A25vctest/html/206.html">[206]ワルター(頂獣操縦服)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/130.html">[130]クリセルダ</option>
-<option value="https://kh20130211.github.io/A25vctest/html/204.html">[204]クリセルダ(バニー)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/186.html">[186]クリセルダ(水着)</option>
+<option value="https://kh20130211.github.io/A25vctest/html/204.html">[204]クリセルダ(バニー)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/144.html">[144]アウグスト</option>
 </optgroup>
 <optgroup label="Season2">
@@ -188,8 +236,8 @@
 </optgroup>
 <optgroup label="🏜️☁️🌊黄昏">
 <option value="https://kh20130211.github.io/A25vctest/html/022.html">[022]アーシャ</option>
-<option value="https://kh20130211.github.io/A25vctest/html/111.html">[111]アーシャ(対錬金党)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/066.html">[066]アーシャ(薬士)</option>
+<option value="https://kh20130211.github.io/A25vctest/html/111.html">[111]アーシャ(対錬金党)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/055.html">[055]ニオ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/023.html">[023]ウィルベル</option>
 <option value="https://kh20130211.github.io/A25vctest/html/112.html">[112]ウィルベル(潜入捜査)</option>
@@ -209,11 +257,11 @@
 <option value="https://kh20130211.github.io/A25vctest/html/067.html">[067]シャリステラ(二人のシャリー)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/068.html">[068]シャルロッテ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/069.html">[069]ナディ</option>
-<option value="https://kh20130211.github.io/A25vctest/html/115.html">[115]コルテス</option>
+<option value="https://kh20130211.github.io/A25vctest/html/115.html">[115]コルテス(未実装)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/114.html">[114]ユリエ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/113.html">[113]ミルカ</option>
 </optgroup>
-<optgroup label="📗🗺️🎨🫧不思議">
+<optgroup label="📗🗺️🎨不思議">
 <option value="https://kh20130211.github.io/A25vctest/html/030.html">[030]ソフィー</option>
 <option value="https://kh20130211.github.io/A25vctest/html/116.html">[116]ソフィー(対錬金党)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/210.html">[210]ソフィー(🆕いつものあたし・改)</option>
@@ -227,7 +275,7 @@
 <option value="https://kh20130211.github.io/A25vctest/html/036.html">[036]フィリス</option>
 <option value="https://kh20130211.github.io/A25vctest/html/077.html">[077]フィリス(決戦)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/123.html">[123]フィリス(親友と歩む未来)</option>
-<option value="https://kh20130211.github.io/A25vctest/html/160.html">[160]リアーネ</option>
+<option value="https://kh20130211.github.io/A25vctest/html/160.html">[160]リアーネ(未実装)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/161.html">[161]イルメリア</option>
 <option value="https://kh20130211.github.io/A25vctest/html/037.html">[037]リディー</option>
 <option value="https://kh20130211.github.io/A25vctest/html/078.html">[078]リディー(決戦)</option>
@@ -241,11 +289,11 @@
 <option value="https://kh20130211.github.io/A25vctest/html/121.html">[121]ライザ(対錬金党)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/162.html">[162]ライザ(🆕21歳_錬金術士の採取着)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/042.html">[042]クラウディア</option>
-<option value="https://kh20130211.github.io/A25vctest/html/118.html">[118]クラウディア(水着)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/098.html">[098]クラウディア(浴衣)</option>
+<option value="https://kh20130211.github.io/A25vctest/html/118.html">[118]クラウディア(水着)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/163.html">[163]クラウディア(🆕21歳_商会の才媛)</option>
-<option value="https://kh20130211.github.io/A25vctest/html/041.html">[041]タオ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/040.html">[040]レント</option>
+<option value="https://kh20130211.github.io/A25vctest/html/041.html">[041]タオ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/062.html">[062]リラ</option>
 <option value="https://kh20130211.github.io/A25vctest/html/099.html">[099]リラ(浴衣)</option>
 <option value="https://kh20130211.github.io/A25vctest/html/060.html">[060]アンペル</option>
